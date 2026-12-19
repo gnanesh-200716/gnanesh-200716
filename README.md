@@ -6,15 +6,15 @@ I'm a CSE student specializing in Artificial Intelligence & Machine Learning.
 
 I'm an aspiring Software Engineer who enjoys building things, learning how they work, and occasionally breaking them in the process.
 
-I like turning random ideas into real projects and learning new technologies by actually using them instead of just collecting tutorials I'll never finish. 😭
+I like turning random ideas into real projects and learning new technologies by actually using them instead of just collecting tutorials I'll never finish. 
 
-My biggest fictional inspiration is Spider-Man — not just because of the suit, but because Peter Parker is basically a guy trying to figure everything out while still showing up and getting the job done. 🕷️
+My biggest fictional inspiration is Spider-Man — not just because of the suit, but because Peter Parker is basically a guy trying to figure everything out while still showing up and getting the job done. 
 
 Turning “what if?” into “it works.” — one project, one bug, and one questionable decision at a time.
 
 ---
 
-### 🧰 Languages and Tools
+###  Languages and Tools
 
 ![My Skills](https://skillicons.dev/icons?i=java,python,javascript,html,css,react,figma,git,github,docker,vscode,postman&theme=light)
 
@@ -30,11 +30,11 @@ Turning “what if?” into “it works.” — one project, one bug, and one qu
 
 I'm currently building my foundation as a Computer Science student specializing in Artificial Intelligence & Machine Learning. My journey is focused on learning how software works, experimenting with different technologies, and turning ideas into real projects.
 
-I learn by building, breaking things, fixing them, and occasionally wondering why the code worked five minutes ago but doesn't anymore. 💀
+I learn by building, breaking things, fixing them, and occasionally wondering why the code worked five minutes ago but doesn't anymore. 
 
 My goal is to grow into a Software Engineer who can not only write code, but also understand problems, design solutions, and build things that people actually find useful.
 
-One project, one bug, and one questionable decision at a time. 🕷️
+One project, one bug, and one questionable decision at a time. 
 
 </details>
 -->
@@ -48,7 +48,7 @@ One project, one bug, and one questionable decision at a time. 🕷️
 
 - I enjoy coding, gaming, movies, and fictional universes.
 - I learn by building, breaking, and rebuilding.
-- I sometimes debug bugs that I personally created. 💀
+- I sometimes debug bugs that I personally created. 
 - Marvel fan, with a slight bias towards Spider-Man.
 - Currently trying to turn "I want to become a software engineer" into "I am one."
 
